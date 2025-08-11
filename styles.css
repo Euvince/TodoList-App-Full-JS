@@ -1,0 +1,19 @@
+body {
+    font-family: "Raleway" sans-serif;
+}
+.form input:first-child {
+    border: 1px solid #d8d2d2;
+}
+.active,
+.links a:hover {
+    color: #FFF;
+    padding: 6px;
+    font-weight: bold;
+    border-radius: 12px;
+    background: rgb(5, 136, 188);
+}
+
+.hide-completed .is-completed,
+.hide-todo .todo-item:not(.is-completed) {
+    display: none;
+}
